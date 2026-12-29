@@ -5,7 +5,7 @@ These days I work on making codebases and team workflows reliable for AI coding 
 
 ## Skills
 
-<img alt="my skills" src="https://skillicons.dev/icons?theme=light&perline=9&i=laravel,php,mysql,docker,terraform,ansible,githubactions,linux,git" />
+<img alt="my skills" src="https://skillicons.dev/icons?theme=light&perline=7&i=laravel,php,mysql,docker,githubactions,linux,git" />
 
 ## More
 
